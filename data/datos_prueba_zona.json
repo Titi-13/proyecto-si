@@ -1,0 +1,91 @@
+{
+    "zona": "Zona Centro - Ameca",
+    "escenarios": [
+        {
+            "id": "flujo_bidireccional_y_cruces",
+            "descripcion": "Valida paso simultáneo en sentidos opuestos del mismo eje y bloqueo en cruces transversales.",
+            "semaforos": {
+                "SEM_01_NS": {
+                    "ubicacion": "Av. Principal y Morelos (Norte -> Sur)",
+                    "cruce_id": "CRUCE_A",
+                    "densidad": 82.0,
+                    "estado_luz": "verde",
+                    "adyacentes": [
+                        "SEM_03_NS"
+                    ],
+                    "conflictos": [
+                        "SEM_02_EO"
+                    ],
+                    "eje_compatible": [
+                        "SEM_01_SN"
+                    ]
+                },
+                "SEM_01_SN": {
+                    "ubicacion": "Av. Principal y Morelos (Sur -> Norte)",
+                    "cruce_id": "CRUCE_A",
+                    "densidad": 68.0,
+                    "estado_luz": "verde",
+                    "adyacentes": [],
+                    "conflictos": [
+                        "SEM_02_EO"
+                    ],
+                    "eje_compatible": [
+                        "SEM_01_NS"
+                    ]
+                },
+                "SEM_02_EO": {
+                    "ubicacion": "Av. Principal y Morelos (Este-Oeste)",
+                    "cruce_id": "CRUCE_A",
+                    "densidad": 88.0,
+                    "estado_luz": "rojo",
+                    "adyacentes": [
+                        "SEM_04_EO"
+                    ],
+                    "conflictos": [
+                        "SEM_01_NS",
+                        "SEM_01_SN"
+                    ],
+                    "eje_compatible": []
+                },
+                "SEM_03_NS": {
+                    "ubicacion": "Av. Principal y Hidalgo (Norte -> Sur)",
+                    "cruce_id": "CRUCE_B",
+                    "densidad": 45.0,
+                    "estado_luz": "rojo",
+                    "adyacentes": [
+                        "SEM_01_NS",
+                        "SEM_05"
+                    ],
+                    "conflictos": [
+                        "SEM_04_EO"
+                    ],
+                    "eje_compatible": []
+                },
+                "SEM_04_EO": {
+                    "ubicacion": "Av. Principal y Hidalgo (Este-Oeste)",
+                    "cruce_id": "CRUCE_B",
+                    "densidad": 25.0,
+                    "estado_luz": "verde",
+                    "adyacentes": [
+                        "SEM_02_EO"
+                    ],
+                    "conflictos": [
+                        "SEM_03_NS"
+                    ],
+                    "eje_compatible": []
+                },
+                "SEM_05": {
+                    "ubicacion": "Salida Sur y Libramiento",
+                    "cruce_id": "CRUCE_C",
+                    "densidad": 65.0,
+                    "estado_luz": "rojo",
+                    "adyacentes": [
+                        "SEM_03_NS"
+                    ],
+                    "conflictos": [],
+                    "eje_compatible": []
+                }
+            }
+        }
+    ]
+}
